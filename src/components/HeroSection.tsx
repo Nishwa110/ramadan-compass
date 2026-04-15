@@ -1,5 +1,4 @@
 import crescentMoon from "@/assets/crescent-moon.png";
-
 const HeroSection = () => {
   return (
     <section className="relative min-h-[70vh] flex flex-col items-center justify-center text-center overflow-hidden px-4">
@@ -14,7 +13,6 @@ const HeroSection = () => {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/80 to-background" />
       </div>
-
       <div className="relative z-10 max-w-3xl mx-auto space-y-6">
         <p className="text-primary font-serif text-lg md:text-xl tracking-wide animate-pulse-glow">
           بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
@@ -37,5 +35,4 @@ const HeroSection = () => {
     </section>
   );
 };
-
 export default HeroSection;
