@@ -1,5 +1,4 @@
 import { ramadanTimes } from "@/data/ramadanTimes";
-
 const TimetableSection = () => {
   return (
     <section className="py-16 px-4">
@@ -10,7 +9,6 @@ const TimetableSection = () => {
         <p className="text-center text-muted-foreground mb-10">
           Sehri & Iftar times for Karachi — Ramadan 1447 AH
         </p>
-
         {/* Header */}
         <div className="hidden md:grid grid-cols-4 gap-4 px-6 py-3 text-sm font-sans uppercase tracking-wider text-muted-foreground border-b border-gold mb-2">
           <span>Day</span>
@@ -18,8 +16,6 @@ const TimetableSection = () => {
           <span>Sehri</span>
           <span>Iftar</span>
         </div>
-
-        {/* Desktop Table */}
         <div className="hidden md:block space-y-1">
           {ramadanTimes.map((day) => (
             <div
@@ -33,8 +29,6 @@ const TimetableSection = () => {
             </div>
           ))}
         </div>
-
-        {/* Mobile Cards */}
         <div className="md:hidden space-y-3">
           {ramadanTimes.map((day) => (
             <div
@@ -62,5 +56,4 @@ const TimetableSection = () => {
     </section>
   );
 };
-
 export default TimetableSection;
